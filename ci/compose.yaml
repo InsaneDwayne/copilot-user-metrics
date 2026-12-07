@@ -30,7 +30,7 @@ services:
       target: frontend-test
 
   db:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_USER: copilot
       POSTGRES_PASSWORD: copilot
